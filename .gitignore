@@ -1,0 +1,20 @@
+# WordPress sensitive configuration
+wp-config.php
+.htaccess.bk
+
+# Backups and exports
+wp-content/aiowps_backups/
+wp-content/ai1wm-backups/
+
+# Cache and temporary upgrade directories
+wp-content/cache/
+wp-content/et-cache/
+wp-content/wpo-cache/
+wp-content/upgrade/
+wp-content/upgrade-temp-backup/
+
+# Logs and OS files
+wp-content/debug.log
+*.log
+.DS_Store
+Thumbs.db

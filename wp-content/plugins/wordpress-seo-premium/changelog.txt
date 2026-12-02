@@ -1,0 +1,7 @@
+*** Yoast SEO premium Changelog ***
+
+
+2025-04-15 - version 24.9
+* fix -  Fixes a bug where the AI generator modal would not be visible when using Astra plugins.
+* update -  Bumps the minimum required version of Yoast SEO to 24.9.
+

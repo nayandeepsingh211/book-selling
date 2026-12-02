@@ -1,0 +1,722 @@
+# Copyright (C) 2024 Acowebs
+# This file is distributed under the same license as the Deposits & Partial Payments for WooCommerce - Pro plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: Deposits & Partial Payments for WooCommerce - Pro 3.1.7\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/aco-woo-deposit-pro\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2024-03-12T11:30:09+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.3.0\n"
+"X-Domain: deposits-partial-payments-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+msgid "Deposits & Partial Payments for WooCommerce - Pro"
+msgstr ""
+
+#. Description of the plugin
+msgid "WooCommerce Deposits allows customers to pay for products using a fixed or percentage amount in WooCommerce store"
+msgstr ""
+
+#. Author of the plugin
+msgid "Acowebs"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "http://acowebs.com"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:207
+msgid "Deposits For WooCommerce"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:207
+#: includes/class-awcdp-backend.php:466
+#: includes/class-awcdp-backend.php:476
+msgid "Deposits"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:208
+#: includes/class-awcdp-deposits.php:47
+#: includes/class-awcdp-deposits.php:54
+msgid "Payment plans"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:231
+msgid "Settings"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:489
+msgid "Checkout Mode Enabled "
+msgstr ""
+
+#: includes/class-awcdp-backend.php:509
+msgid "Enable Deposit "
+msgstr ""
+
+#: includes/class-awcdp-backend.php:511
+#: includes/class-awcdp-backend.php:614
+#: includes/class-awcdp-backend.php:629
+#: includes/class-awcdp-backend.php:1246
+msgid "Yes"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:512
+#: includes/class-awcdp-backend.php:613
+#: includes/class-awcdp-backend.php:628
+msgid "No"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:514
+msgid "Allow customers to pay a deposit for this product."
+msgstr ""
+
+#: includes/class-awcdp-backend.php:520
+#: includes/class-awcdp-backend.php:634
+msgid "Force deposit"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:521
+msgid "If you enable this, the customer will not be allowed to make a full payment."
+msgstr ""
+
+#: includes/class-awcdp-backend.php:527
+#: includes/class-awcdp-backend.php:648
+msgid "Deposit type"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:529
+msgid "Select"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:530
+#: includes/class-awcdp-backend.php:650
+#: templates/admin/order-recalculate-deposit-modal.php:76
+#: templates/admin/order-recalculate-deposit-modal.php:218
+msgid "Fixed"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:531
+#: includes/class-awcdp-backend.php:651
+#: templates/admin/order-recalculate-deposit-modal.php:77
+#: templates/admin/order-recalculate-deposit-modal.php:219
+msgid "Percentage"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:532
+#: includes/class-awcdp-backend.php:652
+#: includes/class-awcdp-backend.php:661
+#: includes/class-awcdp-deposits.php:48
+#: includes/class-awcdp-front-end.php:1858
+#: templates/admin/order-recalculate-deposit-modal.php:78
+#: templates/admin/order-recalculate-deposit-modal.php:220
+msgid "Payment plan"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:538
+#: includes/class-awcdp-backend.php:679
+#: includes/class-awcdp-front-end.php:1852
+#: includes/class-awcdp-front-end.php:1922
+#: includes/class-awcdp-front-end.php:3130
+#: includes/class-awcdp-front-end.php:4252
+msgid "Deposit Amount"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:539
+msgid "The amount of deposit needed. Do not include currency or percent symbols."
+msgstr ""
+
+#: includes/class-awcdp-backend.php:552
+msgid "Payment plan(s)"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:573
+msgid "Deposit Disabled "
+msgstr ""
+
+#: includes/class-awcdp-backend.php:590
+msgid "Deposit settings"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:604
+msgid "Override product deposits settings"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:605
+msgid "This will override parent deposit settings"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:619
+msgid "Enable deposit"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:713
+#: includes/emails/class-awcdp-email-payment-reminder.php:17
+msgid "Acowebs Payment Reminder"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:761
+msgid "Email Partial Payment Reminder"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:779
+msgid "Partial Payment reminder email manually sent to customer."
+msgstr ""
+
+#: includes/class-awcdp-backend.php:827
+#: includes/class-awcdp-backend.php:1228
+#: includes/class-awcdp-backend.php:1572
+#: includes/class-awcdp-front-end.php:2578
+#: includes/class-awcdp-front-end.php:3079
+#: templates/admin/order-recalculate-deposit-modal.php:63
+#: templates/admin/order-recalculate-deposit-modal.php:186
+#: templates/order/awcdp-partial-payment-details.php:47
+msgid "Deposit"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:832
+#: includes/class-awcdp-backend.php:1629
+#: includes/class-awcdp-front-end.php:1808
+#: includes/class-awcdp-front-end.php:1871
+#: includes/class-awcdp-front-end.php:2665
+#: includes/class-awcdp-front-end.php:2687
+#: includes/class-awcdp-front-end.php:3129
+#: includes/class-awcdp-front-end.php:4251
+#: templates/order/awcdp-partial-payment-details.php:45
+msgid "Future Payments"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:874
+msgid "Partial Payments"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:885
+msgid "Partial Payment Due date"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:898
+#: templates/emails/email-partial-payments-details.php:9
+#: templates/order/awcdp-partial-payment-details.php:16
+msgid "Partial payment details"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:959
+msgid "Due date : "
+msgstr ""
+
+#: includes/class-awcdp-backend.php:1058
+msgid "This is a partial payment for order %s"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:1059
+#: templates/admin/order-partial-payments.php:65
+msgid "View"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:1267
+msgid "Recalculate Deposit"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:1333
+msgid "Save order before calculating deposit."
+msgstr ""
+
+#: includes/class-awcdp-backend.php:1757
+#: includes/class-awcdp-front-end.php:3368
+msgid "Partial Payment for order %s"
+msgstr ""
+
+#: includes/class-awcdp-compatibility.php:65
+#: includes/compatibility/woocommerce-appointments.php:46
+#: includes/compatibility/woocommerce-bookings.php:40
+msgctxt "deposits-partial-payments-for-woocommerce"
+msgid "Partially Paid"
+msgstr ""
+
+#: includes/class-awcdp-compatibility.php:70
+#: includes/class-awcdp-deposits.php:140
+#: includes/compatibility/woocommerce-appointments.php:51
+#: includes/compatibility/woocommerce-bookings.php:45
+msgid "Partially Paid <span class=\"count\">(%s)</span>"
+msgid_plural "Partially Paid <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-awcdp-deposits.php:50
+msgid "Add New Payment plan"
+msgstr ""
+
+#: includes/class-awcdp-deposits.php:51
+msgid "Add New %s"
+msgstr ""
+
+#: includes/class-awcdp-deposits.php:52
+msgid "Edit %s"
+msgstr ""
+
+#: includes/class-awcdp-deposits.php:53
+msgid "New %s"
+msgstr ""
+
+#: includes/class-awcdp-deposits.php:55
+msgid "View %s"
+msgstr ""
+
+#: includes/class-awcdp-deposits.php:56
+msgid "Search %s"
+msgstr ""
+
+#: includes/class-awcdp-deposits.php:57
+msgid "No %s Found"
+msgstr ""
+
+#: includes/class-awcdp-deposits.php:58
+msgid "No %s Found In Trash"
+msgstr ""
+
+#: includes/class-awcdp-deposits.php:91
+#: includes/class-awcdp-deposits.php:96
+msgid "Payments"
+msgstr ""
+
+#: includes/class-awcdp-deposits.php:92
+#: templates/admin/order-partial-payments.php:20
+#: templates/emails/email-partial-payments-details.php:14
+#: templates/order/awcdp-partial-payment-details.php:21
+msgid "Payment"
+msgstr ""
+
+#: includes/class-awcdp-deposits.php:93
+msgctxt "custom post type setting"
+msgid "Edit Payment"
+msgstr ""
+
+#: includes/class-awcdp-deposits.php:94
+msgid "Search Payments"
+msgstr ""
+
+#: includes/class-awcdp-deposits.php:95
+msgctxt "custom post type setting"
+msgid "Order"
+msgstr ""
+
+#: includes/class-awcdp-deposits.php:135
+msgctxt "Order status"
+msgid "Partially Paid"
+msgstr ""
+
+#: includes/class-awcdp-front-end.php:532
+#: includes/class-awcdp-front-end.php:542
+msgid "per item"
+msgstr ""
+
+#: includes/class-awcdp-front-end.php:564
+#: includes/class-awcdp-front-end.php:734
+msgid "Pay Deposit"
+msgstr ""
+
+#: includes/class-awcdp-front-end.php:565
+#: includes/class-awcdp-front-end.php:735
+msgid "Pay Full Amount"
+msgstr ""
+
+#: includes/class-awcdp-front-end.php:566
+#: includes/class-awcdp-front-end.php:736
+msgid "Pay a deposit of "
+msgstr ""
+
+#: includes/class-awcdp-front-end.php:609
+#: templates/checkout/awcdp-checkout-deposit.php:50
+msgid "Payment Date"
+msgstr ""
+
+#: includes/class-awcdp-front-end.php:610
+#: templates/admin/order-partial-payments.php:22
+#: templates/checkout/awcdp-checkout-deposit.php:51
+#: templates/emails/email-partial-payments-details.php:16
+#: templates/order/awcdp-partial-payment-details.php:22
+msgid "Amount"
+msgstr ""
+
+#: includes/class-awcdp-front-end.php:1807
+#: includes/class-awcdp-front-end.php:2664
+#: includes/class-awcdp-front-end.php:2686
+#: includes/class-awcdp-front-end.php:3128
+#: includes/class-awcdp-front-end.php:4250
+msgid "Due Today"
+msgstr ""
+
+#: includes/class-awcdp-front-end.php:1924
+msgid "payable in deposit"
+msgstr ""
+
+#: includes/class-awcdp-front-end.php:2306
+msgid "Future payment"
+msgstr ""
+
+#: includes/class-awcdp-front-end.php:2885
+#: includes/compatibility/woocommerce-appointments.php:57
+#: includes/compatibility/woocommerce-bookings.php:51
+msgid "Partially Paid"
+msgstr ""
+
+#: includes/class-awcdp-front-end.php:2980
+msgid "Main order&rsquo;s status is &ldquo;%s&rdquo;&mdash;it cannot be paid for."
+msgstr ""
+
+#: includes/class-awcdp-front-end.php:3478
+msgid "Coupon disount"
+msgstr ""
+
+#: includes/class-awcdp-front-end.php:4071
+#: includes/class-awcdp-front-end.php:4112
+#: includes/class-awcdp-front-end.php:4169
+#: includes/class-awcdp-front-end.php:4218
+msgid "Partial Payment reminder email sent to customer."
+msgstr ""
+
+#: includes/class-awcdp-list.php:121
+msgid "Partial Payment"
+msgstr ""
+
+#: includes/class-awcdp-order.php:318
+msgid "Partial Payment amount:"
+msgstr ""
+
+#: includes/emails/class-awcdp-email-deposit-paid.php:17
+msgid "Acowebs Deposit Payment Received"
+msgstr ""
+
+#: includes/emails/class-awcdp-email-deposit-paid.php:18
+msgid "This emails will be sent to the customer when an order deposit payment is received"
+msgstr ""
+
+#: includes/emails/class-awcdp-email-deposit-paid.php:77
+#: includes/emails/class-awcdp-email-partial-paid.php:93
+#: includes/emails/class-awcdp-email-payment-reminder.php:62
+msgid "Payment Link"
+msgstr ""
+
+#: includes/emails/class-awcdp-email-deposit-paid.php:136
+msgid "Thank you for your order"
+msgstr ""
+
+#: includes/emails/class-awcdp-email-deposit-paid.php:140
+#: includes/emails/class-awcdp-email-partial-paid.php:169
+msgid "Your {site_title} order receipt from {order_date}"
+msgstr ""
+
+#: includes/emails/class-awcdp-email-deposit-paid.php:144
+#: includes/emails/class-awcdp-email-partial-paid.php:173
+#: includes/emails/class-awcdp-email-payment-reminder.php:121
+msgid "To pay the remaining amount, please visit following link {awcdp_payment_link}"
+msgstr ""
+
+#: includes/emails/class-awcdp-email-deposit-paid.php:148
+msgid "Your deposit has been received and your order is now being processed."
+msgstr ""
+
+#: includes/emails/class-awcdp-email-deposit-paid.php:175
+#: includes/emails/class-awcdp-email-partial-paid.php:205
+#: includes/emails/class-awcdp-email-payment-reminder.php:154
+msgid "Placeholders available : %s"
+msgstr ""
+
+#: includes/emails/class-awcdp-email-deposit-paid.php:179
+#: includes/emails/class-awcdp-email-full-payment.php:106
+#: includes/emails/class-awcdp-email-partial-paid.php:209
+#: includes/emails/class-awcdp-email-partial-payment.php:124
+#: includes/emails/class-awcdp-email-payment-reminder.php:158
+msgid "Enable/Disable"
+msgstr ""
+
+#: includes/emails/class-awcdp-email-deposit-paid.php:181
+#: includes/emails/class-awcdp-email-full-payment.php:108
+#: includes/emails/class-awcdp-email-partial-paid.php:211
+#: includes/emails/class-awcdp-email-partial-payment.php:126
+#: includes/emails/class-awcdp-email-payment-reminder.php:160
+msgid "Enable this email notification"
+msgstr ""
+
+#: includes/emails/class-awcdp-email-deposit-paid.php:185
+#: includes/emails/class-awcdp-email-full-payment.php:119
+#: includes/emails/class-awcdp-email-partial-paid.php:215
+#: includes/emails/class-awcdp-email-partial-payment.php:137
+#: includes/emails/class-awcdp-email-payment-reminder.php:164
+msgid "Subject"
+msgstr ""
+
+#: includes/emails/class-awcdp-email-deposit-paid.php:192
+#: includes/emails/class-awcdp-email-full-payment.php:126
+#: includes/emails/class-awcdp-email-partial-paid.php:222
+#: includes/emails/class-awcdp-email-partial-payment.php:144
+#: includes/emails/class-awcdp-email-payment-reminder.php:171
+msgid "Email Heading"
+msgstr ""
+
+#: includes/emails/class-awcdp-email-deposit-paid.php:194
+#: includes/emails/class-awcdp-email-partial-paid.php:224
+#: includes/emails/class-awcdp-email-payment-reminder.php:173
+msgid "Main heading contained within the email. <code>%s</code>."
+msgstr ""
+
+#: includes/emails/class-awcdp-email-deposit-paid.php:199
+#: includes/emails/class-awcdp-email-partial-paid.php:229
+#: includes/emails/class-awcdp-email-payment-reminder.php:178
+msgid "Email text"
+msgstr ""
+
+#: includes/emails/class-awcdp-email-deposit-paid.php:206
+#: includes/emails/class-awcdp-email-partial-paid.php:236
+#: includes/emails/class-awcdp-email-payment-reminder.php:185
+msgid "Payment text"
+msgstr ""
+
+#: includes/emails/class-awcdp-email-deposit-paid.php:208
+#: includes/emails/class-awcdp-email-partial-paid.php:238
+#: includes/emails/class-awcdp-email-payment-reminder.php:187
+msgid "Text that appear with payment link"
+msgstr ""
+
+#: includes/emails/class-awcdp-email-deposit-paid.php:214
+#: includes/emails/class-awcdp-email-partial-paid.php:244
+#: includes/emails/class-awcdp-email-payment-reminder.php:193
+msgid "Additional content"
+msgstr ""
+
+#: includes/emails/class-awcdp-email-deposit-paid.php:216
+#: includes/emails/class-awcdp-email-partial-paid.php:246
+#: includes/emails/class-awcdp-email-payment-reminder.php:195
+msgid "Text to appear below the main email content."
+msgstr ""
+
+#: includes/emails/class-awcdp-email-deposit-paid.php:217
+#: includes/emails/class-awcdp-email-partial-paid.php:247
+#: includes/emails/class-awcdp-email-payment-reminder.php:196
+msgid "N/A"
+msgstr ""
+
+#: includes/emails/class-awcdp-email-deposit-paid.php:222
+#: includes/emails/class-awcdp-email-full-payment.php:133
+#: includes/emails/class-awcdp-email-partial-paid.php:252
+#: includes/emails/class-awcdp-email-partial-payment.php:151
+#: includes/emails/class-awcdp-email-payment-reminder.php:201
+msgid "Email type"
+msgstr ""
+
+#: includes/emails/class-awcdp-email-deposit-paid.php:227
+#: includes/emails/class-awcdp-email-full-payment.php:138
+#: includes/emails/class-awcdp-email-partial-paid.php:257
+#: includes/emails/class-awcdp-email-partial-payment.php:156
+#: includes/emails/class-awcdp-email-payment-reminder.php:206
+msgid "Plain text"
+msgstr ""
+
+#: includes/emails/class-awcdp-email-deposit-paid.php:228
+#: includes/emails/class-awcdp-email-full-payment.php:139
+#: includes/emails/class-awcdp-email-partial-paid.php:258
+#: includes/emails/class-awcdp-email-partial-payment.php:157
+#: includes/emails/class-awcdp-email-payment-reminder.php:207
+msgid "HTML"
+msgstr ""
+
+#: includes/emails/class-awcdp-email-deposit-paid.php:229
+#: includes/emails/class-awcdp-email-full-payment.php:140
+#: includes/emails/class-awcdp-email-partial-paid.php:259
+#: includes/emails/class-awcdp-email-partial-payment.php:158
+#: includes/emails/class-awcdp-email-payment-reminder.php:208
+msgid "Multipart"
+msgstr ""
+
+#: includes/emails/class-awcdp-email-full-payment.php:17
+msgid "Acowebs Full Payment"
+msgstr ""
+
+#: includes/emails/class-awcdp-email-full-payment.php:18
+msgid "This Emails will be sent when an order is completely paid"
+msgstr ""
+
+#: includes/emails/class-awcdp-email-full-payment.php:21
+msgid "[{site_title}] Order completely paid ({order_number}) - {order_date}"
+msgstr ""
+
+#: includes/emails/class-awcdp-email-full-payment.php:22
+msgid "Order payment completed"
+msgstr ""
+
+#: includes/emails/class-awcdp-email-full-payment.php:112
+#: includes/emails/class-awcdp-email-partial-payment.php:130
+msgid "Recipient(s)"
+msgstr ""
+
+#: includes/emails/class-awcdp-email-full-payment.php:114
+#: includes/emails/class-awcdp-email-partial-payment.php:132
+msgid "Email recipients (comma separated). Defaults to <code>%s</code>."
+msgstr ""
+
+#: includes/emails/class-awcdp-email-full-payment.php:121
+#: includes/emails/class-awcdp-email-partial-payment.php:139
+msgid "Email subject. Leave blank to use the default subject: <code>%s</code>."
+msgstr ""
+
+#: includes/emails/class-awcdp-email-full-payment.php:128
+#: includes/emails/class-awcdp-email-partial-payment.php:146
+msgid "Main heading contained within the email. Leave blank to use the default heading: <code>%s</code>."
+msgstr ""
+
+#: includes/emails/class-awcdp-email-partial-paid.php:19
+msgid "Acowebs Partial Payment Received"
+msgstr ""
+
+#: includes/emails/class-awcdp-email-partial-paid.php:20
+msgid "This emails will be sent to the customer when an order partial payment is received"
+msgstr ""
+
+#: includes/emails/class-awcdp-email-partial-paid.php:165
+msgid "Thank you for your payment"
+msgstr ""
+
+#: includes/emails/class-awcdp-email-partial-paid.php:177
+msgid "Your payment {partial_payment_number} has been received."
+msgstr ""
+
+#: includes/emails/class-awcdp-email-partial-payment.php:17
+msgid "Acowebs Partial Payment"
+msgstr ""
+
+#: includes/emails/class-awcdp-email-partial-payment.php:18
+msgid "This Emails will be sent when an order is partially paid"
+msgstr ""
+
+#: includes/emails/class-awcdp-email-partial-payment.php:21
+msgid "[{site_title}] Order partially paid ({order_number}) - {order_date}"
+msgstr ""
+
+#: includes/emails/class-awcdp-email-partial-payment.php:22
+msgid "Order partially paid"
+msgstr ""
+
+#: includes/emails/class-awcdp-email-payment-reminder.php:18
+msgid "This emails will be sent to the customer as Reminder of partially paid order"
+msgstr ""
+
+#: includes/emails/class-awcdp-email-payment-reminder.php:113
+msgid "Partial Payment Reminder #{order_number}"
+msgstr ""
+
+#: includes/emails/class-awcdp-email-payment-reminder.php:117
+msgid "Your {site_title} order payment reminder {order_date}"
+msgstr ""
+
+#: includes/emails/class-awcdp-email-payment-reminder.php:125
+msgid "Please note that the partial payment for your order is still pending."
+msgstr ""
+
+#: templates/admin/order-partial-payments.php:11
+msgid "No payment schedule found."
+msgstr ""
+
+#: templates/admin/order-partial-payments.php:19
+#: templates/emails/email-partial-payments-details.php:13
+#: templates/order/awcdp-partial-payment-details.php:20
+msgid "ID"
+msgstr ""
+
+#: templates/admin/order-partial-payments.php:21
+#: templates/emails/email-partial-payments-details.php:15
+msgid "Payment method"
+msgstr ""
+
+#: templates/admin/order-partial-payments.php:23
+#: templates/emails/email-partial-payments-details.php:17
+#: templates/order/awcdp-partial-payment-details.php:23
+msgid "Status"
+msgstr ""
+
+#: templates/admin/order-recalculate-deposit-modal.php:24
+msgid "With future payment"
+msgstr ""
+
+#: templates/admin/order-recalculate-deposit-modal.php:25
+msgid "With deposit"
+msgstr ""
+
+#: templates/admin/order-recalculate-deposit-modal.php:26
+msgid "Split"
+msgstr ""
+
+#: templates/admin/order-recalculate-deposit-modal.php:46
+msgid "Deposit Calculation"
+msgstr ""
+
+#: templates/admin/order-recalculate-deposit-modal.php:61
+#: templates/admin/order-recalculate-deposit-modal.php:183
+msgid "Enable Deposit"
+msgstr ""
+
+#: templates/admin/order-recalculate-deposit-modal.php:62
+#: templates/admin/order-recalculate-deposit-modal.php:185
+msgid "Amount Type"
+msgstr ""
+
+#: templates/admin/order-recalculate-deposit-modal.php:102
+#: templates/admin/order-recalculate-deposit-modal.php:249
+msgid "Advanced Settings"
+msgstr ""
+
+#: templates/admin/order-recalculate-deposit-modal.php:107
+#: templates/admin/order-recalculate-deposit-modal.php:254
+msgid "Fees Collection"
+msgstr ""
+
+#: templates/admin/order-recalculate-deposit-modal.php:124
+#: templates/admin/order-recalculate-deposit-modal.php:272
+msgid "Taxes Collection"
+msgstr ""
+
+#: templates/admin/order-recalculate-deposit-modal.php:141
+msgid "Shipping Handling"
+msgstr ""
+
+#: templates/admin/order-recalculate-deposit-modal.php:158
+#: templates/admin/order-recalculate-deposit-modal.php:307
+msgid "Coupons Handling"
+msgstr ""
+
+#: templates/admin/order-recalculate-deposit-modal.php:184
+msgid "Item"
+msgstr ""
+
+#: templates/admin/order-recalculate-deposit-modal.php:290
+msgid "Shipping Handling "
+msgstr ""
+
+#: templates/emails/admin-order-fully-paid.php:8
+#: templates/emails/plain/admin-order-fully-paid.php:8
+msgid "Payment completed for an order from %s."
+msgstr ""
+
+#: templates/emails/admin-order-partially-paid.php:9
+#: templates/emails/plain/admin-order-partially-paid.php:8
+msgid "You’ve received a %s order from %s."
+msgstr ""
+
+#: templates/emails/plain/customer-order-deposit-paid.php:14
+#: templates/emails/plain/customer-order-partial-paid.php:14
+#: templates/emails/plain/customer-order-payment-reminder.php:14
+msgid "Order number: %s"
+msgstr ""
+
+#: templates/emails/plain/customer-order-deposit-paid.php:15
+#: templates/emails/plain/customer-order-partial-paid.php:15
+#: templates/emails/plain/customer-order-payment-reminder.php:15
+msgid "Order date: %s"
+msgstr ""
+
+#: templates/order/awcdp-partial-payment-details.php:79
+msgid "Make balance payment :"
+msgstr ""

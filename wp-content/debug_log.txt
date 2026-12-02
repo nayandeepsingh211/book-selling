@@ -1,0 +1,32 @@
+Filter triggered for status: new_order
+Email status not matching.
+Filter triggered for status: customer_processing_order
+Checking term: bag
+Checking term: ignou-combos
+Checking term: ignou-bag-help-books
+Checking term: ignou-cbcs-help-books
+Checking term: ignou-ba-honours-help-books
+Checking term: ignou-baech-help-books
+Checking term: ignou-baegh-help-books
+Checking term: ignou-bag-help-books
+Checking term: ignou-bahih-help-books
+Checking term: ignou-bapah-help-books
+Checking term: ignou-bapch-help-books
+Checking term: ignou-bapsh-help-books
+Checking term: ignou-basoh-help-books
+Checking term: ignou-bscg-help-books
+Checking term: ignou-cbcs-help-books
+Checking term: ignou-bag-help-books
+Checking term: bcomg
+Checking term: ignou-cbcs-help-books
+No ignou-combo product found in the order.
+Filter triggered for status: new_order
+Email status not matching.
+Filter triggered for status: customer_processing_order
+Checking term: ignou-combos
+PDF path: https://www.gullybababooks.in/wp-content/uploads/2024/07/How-to-Pass-IGNOU-Exams-in-Less-Time-and-Efforts.pdf
+PDF file does not exist.
+Filter triggered for status: new_order
+Email status not matching.
+Filter triggered for status: new_order
+Email status not matching.
